@@ -1,0 +1,36 @@
+# Core
+fastapi==0.135.1
+uvicorn==0.41.0
+pydantic==2.12.5
+pydantic-settings==2.13.1
+pydantic-core==2.41.5
+
+# Database
+sqlalchemy==2.0.48
+alembic==1.18.4
+psycopg2-binary==2.9.11
+
+# Auth
+pyjwt==2.11.0
+pwdlib==0.3.0
+python-multipart==0.0.22
+email-validator==2.3.0
+
+# Celery
+celery==5.6.2
+kombu==5.6.2
+billiard==4.2.4
+amqp==5.3.1
+vine==5.1.0
+
+# Redis
+redis==7.3.0
+
+# QR
+qrcode==8.2
+pillow==12.1.1
+
+# Utils
+python-dotenv==1.2.2
+tzdata==2025.3
+pwdlib[argon2]==0.3.0

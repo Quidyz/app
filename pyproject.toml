@@ -1,0 +1,32 @@
+[project]
+name = "app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "alembic>=1.18.4",
+    "celery>=5.6.2",
+    "fastapi>=0.135.1",
+    "pillow>=12.1.1",
+    "psycopg2-binary>=2.9.11",
+    "pwdlib[argon2]>=0.3.0",
+    "pydantic[email]>=2.12.5",
+    "pydantic-settings>=2.13.1",
+    "pyjwt>=2.11.0",
+    "python-jose[cryptography]>=3.5.0",
+    "qrcode[pil]>=8.2",
+    "redis>=7.3.0",
+    "sqlalchemy>=2.0.48",
+    "uvicorn[standard]>=0.41.0",
+    "python-multipart>=0.0.22",
+    "requests>=2.33.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "app",
+]
+
+[tool.ruff.per-file-ignores]
+"alembic/env.py" = ["E402", "F401"]
